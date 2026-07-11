@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "description": "Vollbild-Lauftext-Banner. Nachricht, Farben und Geschwindigkeit konfigurieren und per URL teilen.",
+    "ogLocale": "de_DE"
+  },
+  "edit": {
+    "message": "Nachricht",
+    "messagePlaceholder": "Nachricht eingeben...",
+    "background": "Hintergrund",
+    "text": "Text",
+    "speed": "Geschwindigkeit",
+    "play": "Abspielen"
+  },
+  "play": {
+    "share": "Teilen",
+    "invertColors": "Farben invertieren",
+    "cycleSpeed": "Geschwindigkeit ändern",
+    "stop": "Stopp"
+  },
+  "share": {
+    "linkCopied": "Link kopiert!",
+    "ariaLabel": "Konfiguration teilen"
+  },
+  "install": {
+    "button": "Installieren",
+    "ariaLabel": "App installieren"
+  },
+  "footer": {
+    "github": "GitHub"
+  },
+  "aria": {
+    "backgroundColor": "Hintergrundfarbe",
+    "textColor": "Textfarbe",
+    "stopPlay": "Stoppen und zum Bearbeitungsmodus zurückkehren",
+    "invertColors": "Hintergrund- und Textfarben invertieren",
+    "cycleSpeed": "Geschwindigkeit ändern, derzeit {speed}"
+  }
+}

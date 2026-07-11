@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "description": "Bannière de texte défilant en plein écran. Configurez le message, les couleurs et la vitesse, puis partagez via une URL.",
+    "ogLocale": "fr_FR"
+  },
+  "edit": {
+    "message": "Message",
+    "messagePlaceholder": "Saisissez votre message...",
+    "background": "Arrière-plan",
+    "text": "Texte",
+    "speed": "Vitesse",
+    "play": "Lecture"
+  },
+  "play": {
+    "share": "Partager",
+    "invertColors": "Inverser les couleurs",
+    "cycleSpeed": "Changer la vitesse",
+    "stop": "Arrêter"
+  },
+  "share": {
+    "linkCopied": "Lien copié !",
+    "ariaLabel": "Partager la configuration"
+  },
+  "install": {
+    "button": "Installer",
+    "ariaLabel": "Installer l'application"
+  },
+  "footer": {
+    "github": "GitHub"
+  },
+  "aria": {
+    "backgroundColor": "Couleur d'arrière-plan",
+    "textColor": "Couleur du texte",
+    "stopPlay": "Arrêter et revenir au mode édition",
+    "invertColors": "Inverser les couleurs de fond et de texte",
+    "cycleSpeed": "Changer la vitesse, actuellement {speed}"
+  }
+}

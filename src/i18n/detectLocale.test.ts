@@ -31,8 +31,41 @@ describe('detectLocale', () => {
     expect(detectLocale()).toBe('en')
   })
 
-  it('falls back to english when no candidate matches', () => {
+  it('maps french candidates to fr', () => {
     mockNavigatorLanguages(['fr-FR'])
+    expect(detectLocale()).toBe('fr')
+  })
+
+  it('maps german candidates to de', () => {
+    mockNavigatorLanguages(['de-DE'])
+    expect(detectLocale()).toBe('de')
+  })
+
+  it('maps italian candidates to it', () => {
+    mockNavigatorLanguages(['it-IT'])
+    expect(detectLocale()).toBe('it')
+  })
+
+  it('maps estonian candidates to et', () => {
+    mockNavigatorLanguages(['et-EE'])
+    expect(detectLocale()).toBe('et')
+  })
+
+  it('maps russian candidates to ru', () => {
+    mockNavigatorLanguages(['ru-RU'])
+    expect(detectLocale()).toBe('ru')
+  })
+
+  it('maps chinese candidates to zh-CN', () => {
+    mockNavigatorLanguages(['zh-CN'])
+    expect(detectLocale()).toBe('zh-CN')
+
+    mockNavigatorLanguages(['zh-TW'])
+    expect(detectLocale()).toBe('zh-CN')
+  })
+
+  it('falls back to english when no candidate matches', () => {
+    mockNavigatorLanguages(['ja-JP'])
     expect(detectLocale()).toBe('en')
   })
 

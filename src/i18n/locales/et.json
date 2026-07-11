@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "description": "Täisekraanil keriv tekstibaner. Seadista sõnum, värvid ja kiirus ning jaga URL-i kaudu.",
+    "ogLocale": "et_EE"
+  },
+  "edit": {
+    "message": "Sõnum",
+    "messagePlaceholder": "Sisesta oma sõnum...",
+    "background": "Taust",
+    "text": "Tekst",
+    "speed": "Kiirus",
+    "play": "Esita"
+  },
+  "play": {
+    "share": "Jaga",
+    "invertColors": "Pööra värvid",
+    "cycleSpeed": "Muuda kiirust",
+    "stop": "Peata"
+  },
+  "share": {
+    "linkCopied": "Link kopeeritud!",
+    "ariaLabel": "Jaga seadistust"
+  },
+  "install": {
+    "button": "Paigalda",
+    "ariaLabel": "Paigalda rakendus"
+  },
+  "footer": {
+    "github": "GitHub"
+  },
+  "aria": {
+    "backgroundColor": "Taustavärv",
+    "textColor": "Tekstivärv",
+    "stopPlay": "Peata ja naase redigeerimisrežiimi",
+    "invertColors": "Pööra tausta- ja tekstivärvid",
+    "cycleSpeed": "Muuda kiirust, praegu {speed}"
+  }
+}
