@@ -2,9 +2,7 @@ import { defineComponent, nextTick } from 'vue'
 import { describe, expect, it, vi } from 'vitest'
 import { mount } from '@vue/test-utils'
 import { createI18n } from 'vue-i18n'
-import en from '@/i18n/locales/en.json'
-import ptBR from '@/i18n/locales/pt-BR.json'
-import es from '@/i18n/locales/es.json'
+import { i18nMessages } from '@/i18n/messages'
 import { useDocumentMeta } from './useDocumentMeta'
 
 vi.mock('@/config', () => ({
@@ -29,7 +27,7 @@ describe('useDocumentMeta', () => {
             legacy: false,
             locale: 'en',
             fallbackLocale: 'en',
-            messages: { en, 'pt-BR': ptBR, es },
+            messages: i18nMessages,
           }),
         ],
       },

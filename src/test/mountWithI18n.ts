@@ -1,10 +1,8 @@
 import { mount, type MountingOptions, type VueWrapper } from '@vue/test-utils'
 import { createI18n } from 'vue-i18n'
 import type { Component } from 'vue'
-import en from '@/i18n/locales/en.json'
-import ptBR from '@/i18n/locales/pt-BR.json'
-import es from '@/i18n/locales/es.json'
 import { DEFAULT_LOCALE } from '@/constants'
+import { i18nMessages } from '@/i18n/messages'
 
 export function mountWithI18n(
   component: Component,
@@ -14,7 +12,7 @@ export function mountWithI18n(
     legacy: false,
     locale: DEFAULT_LOCALE,
     fallbackLocale: DEFAULT_LOCALE,
-    messages: { en, 'pt-BR': ptBR, es },
+    messages: i18nMessages,
   })
 
   return mount(component, {

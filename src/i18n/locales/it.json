@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "description": "Banner a testo scorrevole a schermo intero. Configura messaggio, colori e velocità, poi condividi tramite URL.",
+    "ogLocale": "it_IT"
+  },
+  "edit": {
+    "message": "Messaggio",
+    "messagePlaceholder": "Inserisci il tuo messaggio...",
+    "background": "Sfondo",
+    "text": "Testo",
+    "speed": "Velocità",
+    "play": "Riproduci"
+  },
+  "play": {
+    "share": "Condividi",
+    "invertColors": "Inverti colori",
+    "cycleSpeed": "Cambia velocità",
+    "stop": "Stop"
+  },
+  "share": {
+    "linkCopied": "Link copiato!",
+    "ariaLabel": "Condividi configurazione"
+  },
+  "install": {
+    "button": "Installa",
+    "ariaLabel": "Installa app"
+  },
+  "footer": {
+    "github": "GitHub"
+  },
+  "aria": {
+    "backgroundColor": "Colore di sfondo",
+    "textColor": "Colore del testo",
+    "stopPlay": "Ferma e torna alla modalità modifica",
+    "invertColors": "Inverti colori di sfondo e testo",
+    "cycleSpeed": "Cambia velocità, attualmente {speed}"
+  }
+}

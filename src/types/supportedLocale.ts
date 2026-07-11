@@ -1,1 +1,10 @@
-export type SupportedLocale = 'en' | 'pt-BR' | 'es'
+export type SupportedLocale =
+  | 'de'
+  | 'en'
+  | 'es'
+  | 'et'
+  | 'fr'
+  | 'it'
+  | 'pt-BR'
+  | 'ru'
+  | 'zh-CN'

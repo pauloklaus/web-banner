@@ -1,7 +1,13 @@
 import type { SupportedLocale } from '@/types/supportedLocale'
 
 export const SUPPORTED_LOCALES: readonly SupportedLocale[] = [
+  'de',
   'en',
-  'pt-BR',
   'es',
+  'et',
+  'fr',
+  'it',
+  'pt-BR',
+  'ru',
+  'zh-CN',
 ]
