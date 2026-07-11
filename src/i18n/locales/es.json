@@ -1,7 +1,6 @@
 {
   "meta": {
     "description": "Banner de texto desplazable a pantalla completa. Configura mensaje, colores y velocidad y comparte por URL.",
-    "ogImage": "/icons/og-image-es.png",
     "ogLocale": "es_ES"
   },
   "edit": {

@@ -43,11 +43,7 @@ describe('useDocumentMeta', () => {
         .querySelector('meta[name="description"]')
         ?.getAttribute('content'),
     ).toBeTruthy()
-    expect(
-      document.head
-        .querySelector('meta[property="og:image"]')
-        ?.getAttribute('content'),
-    ).toBe('https://example.com/icons/og-image-en.png')
+    expect(document.head.querySelector('meta[property="og:image"]')).toBeNull()
     wrapper.unmount()
   })
 })
