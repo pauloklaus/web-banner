@@ -1,7 +1,6 @@
 {
   "meta": {
     "description": "Fullscreen scrolling text banner. Configure message, colors, and speed, then share via URL.",
-    "ogImage": "/icons/og-image-en.png",
     "ogLocale": "en_US"
   },
   "edit": {

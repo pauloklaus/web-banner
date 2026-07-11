@@ -1,7 +1,6 @@
 {
   "meta": {
     "description": "Banner de texto em rolagem em tela cheia. Configure mensagem, cores e velocidade e compartilhe via URL.",
-    "ogImage": "/icons/og-image-pt.png",
     "ogLocale": "pt_BR"
   },
   "edit": {
