@@ -14,4 +14,5 @@ export function toPlainText(value: unknown): string {
     .replace(CONTROL_CHARS, '')
     .replace(/[\r\n\t]+/g, ' ')
     .slice(0, MAX_MESSAGE_LENGTH)
+    .replace(/[\uD800-\uDBFF]$/u, '')
 }

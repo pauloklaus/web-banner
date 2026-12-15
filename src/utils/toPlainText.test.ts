@@ -28,6 +28,16 @@ describe('toPlainText', () => {
     expect(toPlainText(longText)).toHaveLength(MAX_MESSAGE_LENGTH)
   })
 
+  it('keeps a complete emoji at the message length limit', () => {
+    const message = 'a'.repeat(MAX_MESSAGE_LENGTH - 2) + '🪁'
+    expect(toPlainText(message)).toBe(message)
+  })
+
+  it('drops an emoji that would be split at the message length limit', () => {
+    const prefix = 'a'.repeat(MAX_MESSAGE_LENGTH - 1)
+    expect(toPlainText(prefix + '🪁')).toBe(prefix)
+  })
+
   it('does not interpret HTML tags as markup', () => {
     expect(toPlainText('<script>alert(1)</script>')).toBe(
       '<script>alert(1)</script>',
